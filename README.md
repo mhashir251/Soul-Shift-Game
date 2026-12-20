@@ -1,4 +1,4 @@
-# Soulshift 2D game (C++17 / Win32 / GDI)
+# Soulshift 2D game 
 
 Soulshift is a puzzle platformer we built for CSC241 (Object Oriented
 Programming). The goal is to reach the portal in each of five levels.
