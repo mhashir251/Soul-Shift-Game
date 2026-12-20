@@ -76,9 +76,7 @@ source viewer and UML diagram.
 | `GameManagers.hpp`        | Manages the menu, collisions, level changes and win condition |
 | `lib/SoulShiftEngine.hpp` | Declares the engine classes and their public functions        |
 | `lib/SoulShiftEngine.cpp` | Implements the engine and stores all five level maps          |
-| `OOP_GUIDE.txt`           | Explains the classes and OOP examples in reading order        |
-| `build.bat`               | Builds the windowed game                                      |
-| `build_debug.bat`         | Builds the game with a console for the OOP examples           |
+
 
 ## SoulShiftEngine library
 
